@@ -160,7 +160,7 @@ namespace calculatrice
             btnCarre.TabIndex = 9;
             btnCarre.Text = "x²";
             btnCarre.UseVisualStyleBackColor = true;
-            btnCarre.ClientSizeChanged += btnCarre_Click;
+            btnCarre.Click += btnCarre_Click;
             // 
             // btnInverse
             // 
@@ -414,7 +414,8 @@ namespace calculatrice
             Name = "frmCalculatrice";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Calculatrice";
-            KeyPress += this.frmCalculatrice_KeyPress;
+            KeyDown += frmCalculatrice_KeyDown;
+            KeyPress += frmCalculatrice_KeyPress;
             ResumeLayout(false);
             PerformLayout();
         }

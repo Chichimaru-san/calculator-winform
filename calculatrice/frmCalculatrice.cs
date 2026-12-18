@@ -11,6 +11,7 @@ namespace calculatrice
         bool nouvelleSaisie = true;
         double memoire = 0;
         readonly string sep = ",";
+        bool estEnErreur = false;
 
         public frmCalculatrice()
         {
@@ -23,7 +24,8 @@ namespace calculatrice
         }
         private void frmCalculatrice_KeyPress(object sender, KeyPressEventArgs e)
         {
-            Button? boutonCible = e.KeyChar switch
+            // input chiffre
+            Button? btnChiffre = e.KeyChar switch
             {
                 '0' => btn0,
                 '1' => btn1,
@@ -39,12 +41,63 @@ namespace calculatrice
                 _ => null
             };
 
-            if (boutonCible != null)
+            if (btnChiffre != null)
             {
                 e.Handled = true;
-                EntreeNumerique_Click(boutonCible, EventArgs.Empty);
+                EntreeNumerique_Click(btnChiffre, EventArgs.Empty);
             }
+
+            // input operateurs
+            Button? btnOperateur = e.KeyChar switch
+            {
+                '+' => btnAdd,
+                '-' => btnSous,
+                '*' => btnMul,
+                '/' => btnDiv,
+                '=' => btnEgal,
+                _ => null
+            };
+
+            if (btnOperateur != null)
+            {
+                e.Handled = true;
+                Operateur_Click(btnOperateur, EventArgs.Empty);
+            }
+
+
         }
+
+        private void frmCalculatrice_KeyDown(object sender, KeyEventArgs e)
+        {
+            if (estEnErreur)
+            {
+                EffacerErreur();
+                if (e.KeyCode == Keys.Escape)
+                {
+                    e.SuppressKeyPress = true;
+                    return;
+                }
+
+                if (e.KeyCode == Keys.Escape)
+                {
+                    e.SuppressKeyPress = true;
+                    btnC.PerformClick();
+                }
+                if (e.KeyCode == Keys.Enter)
+                {
+                    e.SuppressKeyPress = true;
+                    btnEgal.PerformClick();
+                }
+                if (e.KeyCode == Keys.Back)
+                {
+                    e.SuppressKeyPress = true;
+                    btnRetour.PerformClick();
+                }
+
+            }
+
+        }
+
 
         //      calculatrice
 
@@ -78,7 +131,11 @@ namespace calculatrice
             if (operateur != "" && !nouvelleSaisie)
             {
                 double? resultat = Calculer(val1, valAffichee, operateur);
-                if (resultat == null) Erreur("Division impossible");
+                if (resultat == null)
+                {
+                    Erreur("Division impossible");
+                    return;
+                }
                 val1 = resultat.Value;
                 Afficher(val1);
 
@@ -101,7 +158,7 @@ namespace calculatrice
                 case "+": return a + b;
                 case "-": return a - b;
                 case "×": return a * b;
-                case "÷": return (b == 0) ? (double?)null : a / b;
+                case "÷": return (b == 0) ? (double?) null : a / b;
             }
             return b;
         }
@@ -114,13 +171,23 @@ namespace calculatrice
             txtAffichage.Text = message;
             lblHistorique.Text = "";
             operateur = "";
-            val1 = 0; nouvelleSaisie = true;
+            val1 = 0; 
+            nouvelleSaisie = true;
+            estEnErreur = true;
+        }
+
+        void EffacerErreur()
+        {
+            txtAffichage.Text = "0"; 
+            estEnErreur = false;
+            nouvelleSaisie = true;
         }
         double Evaluer()
         {
             double val;
             return double.TryParse(txtAffichage.Text, out val) ? val : 0;
         }
+
 
         //      Suppression
         private void btnCE_Click(object sender, EventArgs e) { // del valAffichee
@@ -150,6 +217,7 @@ namespace calculatrice
             txtAffichage.Text = t;
         }
 
+        //      Operation Unaire
         private void btnSigne_Click(object sender, EventArgs e)
         {
             double v = Evaluer();
@@ -166,14 +234,18 @@ namespace calculatrice
         private void btnRacine_Click(object sender, EventArgs e)
         {
             double v = Evaluer();
-            if (v < 0) Erreur("Calcul impossible");
+            if (v < 0)
+            {
+                Erreur("Calcul impossible");
+                return;
+            }
             Afficher(Math.Sqrt(v));
             nouvelleSaisie = true;
         }
 
         private void btnCarre_Click(object sender, EventArgs e) {
             double v = Evaluer();
-            Afficher(v * v);
+            Afficher(Math.Pow(v,2));
             nouvelleSaisie = true;
         }
 

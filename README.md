@@ -10,8 +10,6 @@ A lightweight Windows Forms calculator built in C# with keyboard support, basic 
 
 * Guarded division by zero (`"Division impossible"`) and display truncation to 16 characters.
 
-* Custom `.ico` window and executable icon.
-
 ## Project Structure
 
 * `*.slnx` — Solution root.

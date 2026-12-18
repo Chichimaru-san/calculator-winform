@@ -105,6 +105,7 @@ namespace calculatrice
         {
             Button b = (Button)sender;
             string chiffre = b.Text;
+
             if (!nouvelleSaisie && txtAffichage.Text.Length >= 16)
                 return;
 

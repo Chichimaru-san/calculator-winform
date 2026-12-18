@@ -105,6 +105,8 @@ namespace calculatrice
         {
             Button b = (Button)sender;
             string chiffre = b.Text;
+            if (!nouvelleSaisie && txtAffichage.Text.Length >= 16)
+                return;
 
             if (chiffre == sep)
             {
@@ -165,7 +167,7 @@ namespace calculatrice
 
         void Afficher(double val)
         {
-            txtAffichage.Text = val.ToString();
+            txtAffichage.Text = val.ToString("G16");
         }
         void Erreur(string message) {
             txtAffichage.Text = message;
@@ -187,6 +189,7 @@ namespace calculatrice
             double val;
             return double.TryParse(txtAffichage.Text, out val) ? val : 0;
         }
+
 
 
         //      Suppression

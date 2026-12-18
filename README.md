@@ -2,6 +2,9 @@
 
 A lightweight Windows Forms calculator built in C# with keyboard support, basic error handling, and a 16-character display cap.
 
+<img width="518" height="533" alt="image" src="https://github.com/user-attachments/assets/67a8417b-fb64-4556-98ec-16ce57b8bcc9" />
+
+
 ## Features
 
 * Basic arithmetic (`+`, `-`, `*`, `/`) plus square (`x²`) and clear (`C`).

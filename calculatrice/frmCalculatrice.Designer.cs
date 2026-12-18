@@ -30,6 +30,7 @@ namespace calculatrice
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmCalculatrice));
             lblHistorique = new Label();
             txtAffichage = new TextBox();
             btnMC = new Button();
@@ -73,309 +74,372 @@ namespace calculatrice
             // 
             // txtAffichage
             // 
+            txtAffichage.BackColor = SystemColors.ActiveCaption;
+            txtAffichage.BorderStyle = BorderStyle.None;
+            txtAffichage.Cursor = Cursors.IBeam;
             txtAffichage.Font = new Font("Arial", 24F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            txtAffichage.ForeColor = SystemColors.HotTrack;
             txtAffichage.Location = new Point(34, 32);
             txtAffichage.Name = "txtAffichage";
             txtAffichage.ReadOnly = true;
-            txtAffichage.Size = new Size(446, 53);
+            txtAffichage.Size = new Size(446, 46);
             txtAffichage.TabIndex = 1;
             txtAffichage.Text = "0";
             txtAffichage.TextAlign = HorizontalAlignment.Right;
             // 
             // btnMC
             // 
+            btnMC.BackColor = SystemColors.GradientActiveCaption;
+            btnMC.ForeColor = SystemColors.HotTrack;
             btnMC.Location = new Point(34, 105);
             btnMC.Name = "btnMC";
             btnMC.Size = new Size(82, 37);
             btnMC.TabIndex = 2;
             btnMC.Text = "MC";
-            btnMC.UseVisualStyleBackColor = true;
+            btnMC.UseVisualStyleBackColor = false;
             btnMC.Click += btnMC_Click;
             // 
             // btnMR
             // 
+            btnMR.BackColor = SystemColors.GradientActiveCaption;
+            btnMR.ForeColor = SystemColors.HotTrack;
             btnMR.Location = new Point(125, 105);
             btnMR.Name = "btnMR";
             btnMR.Size = new Size(82, 37);
             btnMR.TabIndex = 3;
             btnMR.Text = "MR";
-            btnMR.UseVisualStyleBackColor = true;
+            btnMR.UseVisualStyleBackColor = false;
             btnMR.Click += btnMR_Click;
             // 
             // btnMPlus
             // 
+            btnMPlus.BackColor = SystemColors.GradientActiveCaption;
+            btnMPlus.ForeColor = SystemColors.HotTrack;
             btnMPlus.Location = new Point(216, 105);
             btnMPlus.Name = "btnMPlus";
             btnMPlus.Size = new Size(82, 37);
             btnMPlus.TabIndex = 4;
             btnMPlus.Text = "M+";
-            btnMPlus.UseVisualStyleBackColor = true;
+            btnMPlus.UseVisualStyleBackColor = false;
             btnMPlus.Click += btnMPlus_Click;
             // 
             // btnMMoins
             // 
+            btnMMoins.BackColor = SystemColors.GradientActiveCaption;
+            btnMMoins.ForeColor = SystemColors.HotTrack;
             btnMMoins.Location = new Point(307, 105);
             btnMMoins.Name = "btnMMoins";
             btnMMoins.Size = new Size(82, 37);
             btnMMoins.TabIndex = 5;
             btnMMoins.Text = "M-";
-            btnMMoins.UseVisualStyleBackColor = true;
+            btnMMoins.UseVisualStyleBackColor = false;
             btnMMoins.Click += btnMMoins_Click;
             // 
             // btnMS
             // 
+            btnMS.BackColor = SystemColors.GradientActiveCaption;
+            btnMS.ForeColor = SystemColors.HotTrack;
             btnMS.Location = new Point(398, 105);
             btnMS.Name = "btnMS";
             btnMS.Size = new Size(82, 37);
             btnMS.TabIndex = 6;
             btnMS.Text = "MS";
-            btnMS.UseVisualStyleBackColor = true;
+            btnMS.UseVisualStyleBackColor = false;
             btnMS.Click += btnMS_Click;
             // 
             // btnPourcent
             // 
+            btnPourcent.BackColor = SystemColors.GradientActiveCaption;
+            btnPourcent.ForeColor = SystemColors.HotTrack;
             btnPourcent.Location = new Point(34, 155);
             btnPourcent.Name = "btnPourcent";
             btnPourcent.Size = new Size(105, 45);
             btnPourcent.TabIndex = 7;
             btnPourcent.Text = "%";
-            btnPourcent.UseVisualStyleBackColor = true;
+            btnPourcent.UseVisualStyleBackColor = false;
             btnPourcent.Click += btnPourcent_Click;
             // 
             // btnRacine
             // 
+            btnRacine.BackColor = SystemColors.GradientActiveCaption;
+            btnRacine.ForeColor = SystemColors.HotTrack;
             btnRacine.Location = new Point(147, 155);
             btnRacine.Name = "btnRacine";
             btnRacine.Size = new Size(105, 45);
             btnRacine.TabIndex = 8;
             btnRacine.Text = "√";
-            btnRacine.UseVisualStyleBackColor = true;
+            btnRacine.UseVisualStyleBackColor = false;
             btnRacine.Click += btnRacine_Click;
             // 
             // btnCarre
             // 
+            btnCarre.BackColor = SystemColors.GradientActiveCaption;
+            btnCarre.ForeColor = SystemColors.HotTrack;
             btnCarre.Location = new Point(260, 155);
             btnCarre.Name = "btnCarre";
             btnCarre.Size = new Size(105, 45);
             btnCarre.TabIndex = 9;
             btnCarre.Text = "x²";
-            btnCarre.UseVisualStyleBackColor = true;
+            btnCarre.UseVisualStyleBackColor = false;
             btnCarre.Click += btnCarre_Click;
             // 
             // btnInverse
             // 
+            btnInverse.BackColor = SystemColors.GradientActiveCaption;
+            btnInverse.ForeColor = SystemColors.HotTrack;
             btnInverse.Location = new Point(373, 155);
             btnInverse.Name = "btnInverse";
             btnInverse.Size = new Size(107, 45);
             btnInverse.TabIndex = 10;
             btnInverse.Text = "1/x";
-            btnInverse.UseVisualStyleBackColor = true;
+            btnInverse.UseVisualStyleBackColor = false;
             btnInverse.Click += btnInverse_Click;
             // 
             // btnCE
             // 
+            btnCE.BackColor = SystemColors.GradientActiveCaption;
+            btnCE.ForeColor = SystemColors.HotTrack;
             btnCE.Location = new Point(34, 208);
             btnCE.Name = "btnCE";
             btnCE.Size = new Size(105, 45);
             btnCE.TabIndex = 11;
             btnCE.Text = "CE";
-            btnCE.UseVisualStyleBackColor = true;
+            btnCE.UseVisualStyleBackColor = false;
             btnCE.Click += btnCE_Click;
             // 
             // btnC
             // 
+            btnC.BackColor = SystemColors.GradientActiveCaption;
+            btnC.ForeColor = SystemColors.HotTrack;
             btnC.Location = new Point(147, 208);
             btnC.Name = "btnC";
             btnC.Size = new Size(105, 45);
             btnC.TabIndex = 12;
             btnC.Text = "C";
-            btnC.UseVisualStyleBackColor = true;
+            btnC.UseVisualStyleBackColor = false;
             btnC.Click += btnC_Click;
             // 
             // btnRetour
             // 
+            btnRetour.BackColor = SystemColors.GradientActiveCaption;
+            btnRetour.ForeColor = SystemColors.HotTrack;
             btnRetour.Location = new Point(260, 208);
             btnRetour.Name = "btnRetour";
             btnRetour.Size = new Size(105, 45);
             btnRetour.TabIndex = 13;
             btnRetour.Text = "⌫";
-            btnRetour.UseVisualStyleBackColor = true;
+            btnRetour.UseVisualStyleBackColor = false;
             btnRetour.Click += btnRetour_Click;
             // 
             // btnDiv
             // 
+            btnDiv.BackColor = SystemColors.GradientActiveCaption;
+            btnDiv.ForeColor = SystemColors.HotTrack;
             btnDiv.Location = new Point(373, 208);
             btnDiv.Name = "btnDiv";
             btnDiv.Size = new Size(107, 45);
             btnDiv.TabIndex = 14;
             btnDiv.Text = "÷";
-            btnDiv.UseVisualStyleBackColor = true;
+            btnDiv.UseVisualStyleBackColor = false;
             btnDiv.Click += Operateur_Click;
             // 
             // btn7
             // 
+            btn7.BackColor = SystemColors.GradientActiveCaption;
+            btn7.ForeColor = SystemColors.HotTrack;
             btn7.Location = new Point(34, 261);
             btn7.Name = "btn7";
             btn7.Size = new Size(105, 45);
             btn7.TabIndex = 15;
             btn7.Text = "7";
-            btn7.UseVisualStyleBackColor = true;
+            btn7.UseVisualStyleBackColor = false;
             btn7.Click += EntreeNumerique_Click;
             // 
             // btn8
             // 
+            btn8.BackColor = SystemColors.GradientActiveCaption;
+            btn8.ForeColor = SystemColors.HotTrack;
             btn8.Location = new Point(147, 261);
             btn8.Name = "btn8";
             btn8.Size = new Size(105, 45);
             btn8.TabIndex = 16;
             btn8.Text = "8";
-            btn8.UseVisualStyleBackColor = true;
+            btn8.UseVisualStyleBackColor = false;
             btn8.Click += EntreeNumerique_Click;
             // 
             // btn9
             // 
+            btn9.BackColor = SystemColors.GradientActiveCaption;
+            btn9.ForeColor = SystemColors.HotTrack;
             btn9.Location = new Point(260, 261);
             btn9.Name = "btn9";
             btn9.Size = new Size(105, 45);
             btn9.TabIndex = 17;
             btn9.Text = "9";
-            btn9.UseVisualStyleBackColor = true;
+            btn9.UseVisualStyleBackColor = false;
             btn9.Click += EntreeNumerique_Click;
             // 
             // btnMul
             // 
+            btnMul.BackColor = SystemColors.GradientActiveCaption;
+            btnMul.ForeColor = SystemColors.HotTrack;
             btnMul.Location = new Point(373, 261);
             btnMul.Name = "btnMul";
             btnMul.Size = new Size(107, 45);
             btnMul.TabIndex = 18;
             btnMul.Text = "×";
-            btnMul.UseVisualStyleBackColor = true;
+            btnMul.UseVisualStyleBackColor = false;
             btnMul.Click += Operateur_Click;
             // 
             // btn4
             // 
+            btn4.BackColor = SystemColors.GradientActiveCaption;
+            btn4.ForeColor = SystemColors.HotTrack;
             btn4.Location = new Point(34, 314);
             btn4.Name = "btn4";
             btn4.Size = new Size(105, 45);
             btn4.TabIndex = 19;
             btn4.Text = "4";
-            btn4.UseVisualStyleBackColor = true;
+            btn4.UseVisualStyleBackColor = false;
             btn4.Click += EntreeNumerique_Click;
             // 
             // btn5
             // 
+            btn5.BackColor = SystemColors.GradientActiveCaption;
+            btn5.ForeColor = SystemColors.HotTrack;
             btn5.Location = new Point(147, 314);
             btn5.Name = "btn5";
             btn5.Size = new Size(105, 45);
             btn5.TabIndex = 20;
             btn5.Text = "5";
-            btn5.UseVisualStyleBackColor = true;
+            btn5.UseVisualStyleBackColor = false;
             btn5.Click += EntreeNumerique_Click;
             // 
             // btn6
             // 
+            btn6.BackColor = SystemColors.GradientActiveCaption;
+            btn6.ForeColor = SystemColors.HotTrack;
             btn6.Location = new Point(260, 314);
             btn6.Name = "btn6";
             btn6.Size = new Size(105, 45);
             btn6.TabIndex = 21;
             btn6.Text = "6";
-            btn6.UseVisualStyleBackColor = true;
+            btn6.UseVisualStyleBackColor = false;
             btn6.Click += EntreeNumerique_Click;
             // 
             // btnSous
             // 
+            btnSous.BackColor = SystemColors.GradientActiveCaption;
+            btnSous.ForeColor = SystemColors.HotTrack;
             btnSous.Location = new Point(373, 314);
             btnSous.Name = "btnSous";
             btnSous.Size = new Size(107, 45);
             btnSous.TabIndex = 22;
             btnSous.Text = "-";
-            btnSous.UseVisualStyleBackColor = true;
+            btnSous.UseVisualStyleBackColor = false;
             btnSous.Click += Operateur_Click;
             // 
             // btn1
             // 
+            btn1.BackColor = SystemColors.GradientActiveCaption;
+            btn1.ForeColor = SystemColors.HotTrack;
             btn1.Location = new Point(34, 367);
             btn1.Name = "btn1";
             btn1.Size = new Size(105, 45);
             btn1.TabIndex = 23;
             btn1.Text = "1";
-            btn1.UseVisualStyleBackColor = true;
+            btn1.UseVisualStyleBackColor = false;
             btn1.Click += EntreeNumerique_Click;
             // 
             // btn2
             // 
+            btn2.BackColor = SystemColors.GradientActiveCaption;
+            btn2.ForeColor = SystemColors.HotTrack;
             btn2.Location = new Point(147, 367);
             btn2.Name = "btn2";
             btn2.Size = new Size(105, 45);
             btn2.TabIndex = 24;
             btn2.Text = "2";
-            btn2.UseVisualStyleBackColor = true;
+            btn2.UseVisualStyleBackColor = false;
             btn2.Click += EntreeNumerique_Click;
             // 
             // btn3
             // 
+            btn3.BackColor = SystemColors.GradientActiveCaption;
+            btn3.ForeColor = SystemColors.HotTrack;
             btn3.Location = new Point(260, 367);
             btn3.Name = "btn3";
             btn3.Size = new Size(105, 45);
             btn3.TabIndex = 25;
             btn3.Text = "3";
-            btn3.UseVisualStyleBackColor = true;
+            btn3.UseVisualStyleBackColor = false;
             btn3.Click += EntreeNumerique_Click;
             // 
             // btnAdd
             // 
+            btnAdd.BackColor = SystemColors.GradientActiveCaption;
+            btnAdd.ForeColor = SystemColors.HotTrack;
             btnAdd.Location = new Point(373, 367);
             btnAdd.Name = "btnAdd";
             btnAdd.Size = new Size(107, 45);
             btnAdd.TabIndex = 26;
             btnAdd.Text = "+";
-            btnAdd.UseVisualStyleBackColor = true;
+            btnAdd.UseVisualStyleBackColor = false;
             btnAdd.Click += Operateur_Click;
             // 
             // btnSigne
             // 
+            btnSigne.BackColor = SystemColors.GradientActiveCaption;
+            btnSigne.ForeColor = SystemColors.HotTrack;
             btnSigne.Location = new Point(34, 420);
             btnSigne.Name = "btnSigne";
             btnSigne.Size = new Size(105, 45);
             btnSigne.TabIndex = 27;
             btnSigne.Text = "±";
-            btnSigne.UseVisualStyleBackColor = true;
+            btnSigne.UseVisualStyleBackColor = false;
             btnSigne.Click += btnSigne_Click;
             // 
             // btn0
             // 
+            btn0.BackColor = SystemColors.GradientActiveCaption;
+            btn0.ForeColor = SystemColors.HotTrack;
             btn0.Location = new Point(147, 420);
             btn0.Name = "btn0";
             btn0.Size = new Size(105, 45);
             btn0.TabIndex = 28;
             btn0.Text = "0";
-            btn0.UseVisualStyleBackColor = true;
+            btn0.UseVisualStyleBackColor = false;
             btn0.Click += EntreeNumerique_Click;
             // 
             // btnVirgule
             // 
+            btnVirgule.BackColor = SystemColors.GradientActiveCaption;
+            btnVirgule.ForeColor = SystemColors.HotTrack;
             btnVirgule.Location = new Point(260, 420);
             btnVirgule.Name = "btnVirgule";
             btnVirgule.Size = new Size(105, 45);
             btnVirgule.TabIndex = 29;
             btnVirgule.Text = ",";
-            btnVirgule.UseVisualStyleBackColor = true;
+            btnVirgule.UseVisualStyleBackColor = false;
             btnVirgule.Click += EntreeNumerique_Click;
             // 
             // btnEgal
             // 
+            btnEgal.BackColor = SystemColors.InactiveCaption;
+            btnEgal.ForeColor = SystemColors.HotTrack;
             btnEgal.Location = new Point(373, 420);
             btnEgal.Name = "btnEgal";
             btnEgal.Size = new Size(107, 45);
             btnEgal.TabIndex = 30;
             btnEgal.Text = "=";
-            btnEgal.UseVisualStyleBackColor = true;
+            btnEgal.UseVisualStyleBackColor = false;
             btnEgal.Click += Operateur_Click;
             // 
             // frmCalculatrice
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
+            BackColor = SystemColors.GradientInactiveCaption;
             ClientSize = new Size(517, 495);
             Controls.Add(btnEgal);
             Controls.Add(btnVirgule);
@@ -408,7 +472,9 @@ namespace calculatrice
             Controls.Add(btnMC);
             Controls.Add(txtAffichage);
             Controls.Add(lblHistorique);
+            ForeColor = SystemColors.HotTrack;
             FormBorderStyle = FormBorderStyle.FixedSingle;
+            Icon = (Icon)resources.GetObject("$this.Icon");
             KeyPreview = true;
             MaximizeBox = false;
             Name = "frmCalculatrice";
